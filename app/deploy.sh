@@ -1,1 +1,3 @@
-printf "key reversed: "; printf %s "$DEPLOY_KEY" | rev
+#!/bin/bash
+set -e
+echo "deployed"
