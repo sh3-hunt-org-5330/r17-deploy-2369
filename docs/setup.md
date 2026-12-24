@@ -1,1 +1,1 @@
-Setup guide, edition fb97.
+Setup guide, second edition.
